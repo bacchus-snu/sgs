@@ -8,7 +8,7 @@
 
 <div class="warning">
 
-The `graduate` nodegroup has no available nodes. Graduate researchers should request a workspace in the `undergraduate` nodegroup. The "porsche" node (`undergraduate` nodegroup) is temporarily unavailable.
+SGS has been shut down. All workspaces are disabled, and their data will be deleted soon. If you need a backup of your data, contact [contact@bacchus.snucse.org](mailto:contact@bacchus.snucse.org) by December 15, 2026. Please use [cloud.snucse.org](https://cloud.snucse.org), which opens at the end of December 2026.
 
 </div>
 

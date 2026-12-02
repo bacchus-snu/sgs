@@ -48,7 +48,7 @@ The node group for graduate researchers includes the "bentley" node.
 
 <div class="warning">
 
-The "bentley" node is unavailable. Graduate researchers should request a workspace in the `undergraduate` nodegroup.
+SGS has been shut down. All workspaces are disabled, and their data will be deleted soon. If you need a backup of your data, contact [contact@bacchus.snucse.org](mailto:contact@bacchus.snucse.org) by December 15, 2026. Please use [cloud.snucse.org](https://cloud.snucse.org), which opens at the end of December 2026.
 
 </div>
 

@@ -1,5 +1,11 @@
 # SNUCSE GPU Service 3.0
 
+<div class="warning">
+
+SGS has been shut down. All workspaces are disabled, and their data will be deleted soon. If you need a backup of your data, contact [contact@bacchus.snucse.org](mailto:contact@bacchus.snucse.org) by December 15, 2026. Please use [cloud.snucse.org](https://cloud.snucse.org), which opens at the end of December 2026.
+
+</div>
+
 SNUCSE GPU Service (SGS) 3.0 is a free service provided to students in the SNU
 CSE department. Before using this service, make sure you read this manual very
 carefully.
